@@ -1,0 +1,9 @@
+{
+  "name": "og-undertow",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-28",
+  "workers_dev": true,
+  "build": {
+    "command": "node build.mjs"
+  }
+}
