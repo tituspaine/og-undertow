@@ -1,4 +1,4 @@
-const cacheName='og-undertow-3f5849326a5c';
+const cacheName='og-undertow-72b1e009ddf2';
 const files=["/","/install.js","/app.webmanifest","/icon.svg","/icon-192.png","/icon-512.png"];
 self.addEventListener('install', event=>event.waitUntil((async()=>{
   const cache=await caches.open(cacheName);

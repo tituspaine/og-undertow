@@ -2,7 +2,7 @@
 
 [Play in a browser](https://og-undertow.tituspainework.workers.dev/) · [OG Games](https://oggames.orendrix.com/#game/undertow)
 
-Pilot a little yellow sub through changing currents. Recover three relics, find a hidden crown and reach the surface before your air runs out.
+Dive through four mapped expeditions. Unlock floodgates, tow life pods to oxygen vents, then use sonar to find relics in the dark.
 
 ## How to play
 
